@@ -1,6 +1,6 @@
 export const Container7 = () => {
   return (
-    <div className="w-[1280px] h-[330px] bg-[#ECE8E0] flex flex-col justify-center items-center ">
+    <div className="w-[100%] h-[330px] bg-[#ECE8E0] flex flex-col justify-center items-center ">
       <div className="w-[1184px] h-[143px]  flex gap-[24px] items-center">
         <div className="w-[378.67px] h-[114px]">
           <h1 className="text-[22px] font-[500] text-[#1C1C17] font-['Newsreader']">

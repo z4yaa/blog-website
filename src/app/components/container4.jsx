@@ -2,7 +2,7 @@ import { Card } from "./card";
 
 export const Container4 = () => {
   return (
-    <div className="w-[1280px] h-[559.5px] bg-[#FDF9F1F2] flex justify-center">
+    <div className="w-[100%] h-[559.5px] bg-[#FDF9F1F2] flex justify-center">
       <div className="w-[1184px] h-[500px] flex flex-col border-b border-[#c4b8b883]  ">
         <div className="w-[1184px] h-[39px] flex justify-between border-b border-[#c4b8b883] items-center">
           <h1 className="text-[22px] font-['Newsreader'] text-[#1C1C17]">

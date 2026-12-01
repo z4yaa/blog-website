@@ -1,6 +1,6 @@
 export const Header = () => {
   return (
-    <div className="w-[1280px] h-[81px] bg-[#FDF9F1F2] flex items-center justify-center gap-[196.4px] border-b border-[#c4b8b883]">
+    <div className="w-[100%] h-[81px] bg-[#FDF9F1F2] flex items-center justify-center gap-[196.4px] border-b border-[#c4b8b883]">
       <h1 className="font-[500] text-[28px] text-[#1C1C17] font-['Newsreader']">
         The Monograph
       </h1>
